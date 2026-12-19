@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Para viewers]]
 - [[Para streamers y mods]]
+- [[Moderacion]]
 - [[Privacidad y seguridad]]
 - [[Problemas frecuentes]]
 - [[Administracion]]
