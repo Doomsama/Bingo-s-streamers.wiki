@@ -23,6 +23,16 @@ Hay dos formatos y el streamer elige cuál se usa:
 - Cuando el mod acepta la frase, tu casilla se pone **rosa**. Eso es lo que cuenta para ganar.
 - Cuando completes el patrón, pulsa **¡Bingo!**.
 
+## Reglas y reportes
+- Las frases con links, correos, @usuarios o teléfonos se bloquean solas, y hay un límite de **3 frases por hora**. Lee las reglas completas en la página: enlace **Reglas y privacidad** al pie.
+- Si ves una frase que no va, usa **⚑ Reportar una frase** (debajo de las frases del pool) y un mod la revisará.
+
+## Ganar
+Cuando pulsas **¡Bingo!** el servidor revisa tu cartón y un mod debe **confirmar** tu victoria. Mientras tanto verás "Bingo enviado".
+
+## Borrar mis datos
+Si inicias sesión, al pie de la página aparece **Borrar mis datos**. Elimina tu cuenta del bingo, tu cartón, tus votos y tus frases (si eres streamer, también tu canal). No se puede deshacer.
+
 ## Patrones para ganar
 
 | Formato | Patrones posibles |
