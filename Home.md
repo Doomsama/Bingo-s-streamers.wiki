@@ -17,11 +17,12 @@ Bingo interactivo para streamers. Cada viewer arma su cartón con frases (por ej
 
 ## Guías
 
-- [Para viewers](Para-viewers): armar tu cartón, votar y ganar.
-- [Para streamers y mods](Para-streamers-y-mods): crear tu canal, el panel de Mod, moderadores, branding y overlay para OBS.
-- [Privacidad y seguridad](Privacidad-y-seguridad): qué datos se ven y cómo se protegen.
-- [Problemas frecuentes](Problemas-frecuentes): errores comunes y cómo resolverlos.
-- [Administración](Administracion): archivos, hosting, base de datos y login con Twitch.
+- [[Para viewers]]: armar tu cartón, votar y ganar.
+- [[Para streamers y mods]]: crear tu canal, el panel de Mod, moderadores, branding y overlay para OBS.
+- [[Moderacion]]: filtros, modo protegido, bloqueos, reportes y registro de acciones.
+- [[Privacidad y seguridad]]: qué datos se ven y cómo se protegen.
+- [[Problemas frecuentes]]: errores comunes y cómo resolverlos.
+- [[Administracion]]: archivos, hosting, base de datos y login con Twitch.
 
 ## Próximamente
 
