@@ -11,6 +11,18 @@ Esta guía explica cómo protege el bingo a tu canal y qué puedes hacer tú com
 
 Además, **Aprobar frases de viewers** viene activado por defecto: las frases de viewers quedan en **Por aprobar** hasta que un mod las acepte.
 
+## Sugerencias de viewers
+
+En la pestaña **Mod** hay una caja **💡 Sugerencias de viewers** que siempre está visible. Ahí aparecen las frases que escriben los viewers y que esperan tu revisión.
+
+1. Cada sugerencia muestra la frase, quién la escribió y cuatro botones: **Aprobar**, **✏️ Editar**, **Rechazar** y **🚫** (bloquear al autor).
+2. **Aprobar** la pasa al pool, para que todos puedan usarla.
+3. **Editar** te deja corregir el texto antes de aprobarla (por ejemplo, una falta de ortografía).
+4. **Rechazar** la quita.
+5. Si la caja dice que la aprobación está apagada, pulsa **Activar aprobación**: así las frases de viewers pasan por aquí en vez de entrar directo al pool.
+
+Los viewers ven sus propias sugerencias en revisión debajo de su cartón.
+
 ## Qué sale en el overlay
 
 - En **Votando** solo salen frases que un mod haya aprobado o confirmado. Una frase de un viewer no puede aparecer en tu stream sin que la veas.
