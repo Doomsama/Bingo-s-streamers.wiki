@@ -22,6 +22,9 @@ Tu link para viewers es: `https://doomsama.github.io/Bingo-s-streamers/?c=TU_USU
 
 **Nueva ronda.** Borra cartones, votos, frases cantadas y ganadores. **Se conservan** los perfiles y el pool de frases, y a cada participante se le suma una ronda jugada.
 
+## Moderación
+Filtros automáticos, modo protegido, palabras prohibidas, bloqueos, confirmación de ganadores, reportes y registro de acciones: mira la guía de [[Moderacion]].
+
 ## Moderadores
 En la sección **Moderadores** del panel:
 - **Agregar mod:** escribe el usuario de Twitch y pulsa **Agregar mod**. La persona tendrá acceso al panel cuando inicie sesión en la página.
