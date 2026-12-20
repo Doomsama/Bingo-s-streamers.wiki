@@ -22,7 +22,6 @@ Bingo interactivo para streamers. Cada viewer arma su cartón con frases (por ej
 - [[Moderacion]]: filtros, modo protegido, bloqueos, reportes y registro de acciones.
 - [[Privacidad y seguridad]]: qué datos se ven y cómo se protegen.
 - [[Problemas frecuentes]]: errores comunes y cómo resolverlos.
-- [[Administracion]]: archivos, hosting, base de datos y login con Twitch.
 
 ## Próximamente
 
