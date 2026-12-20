@@ -49,7 +49,8 @@ Los viewers ven sus propias sugerencias en revisión debajo de su cartón.
 
 ### Confirmar o rechazar ganadores
 1. Cuando alguien pulsa **¡Bingo!**, aparece en **Ganadores** como "por confirmar".
-2. Pulsa **Confirmar** para que salga en el overlay, o **Rechazar** si no corresponde (por ejemplo, un nombre inapropiado). También puedes bloquearlo con 🚫.
+2. Pulsa **👁 Ver cartón** para revisar su cartón: las frases **confirmadas** salen en rosa, las que siguen **sin confirmar** salen en blanco y la línea o patrón ganador se marca con **borde dorado**. Así compruebas que el bingo es de verdad.
+3. Desde esa misma ventana (o desde la lista) pulsa **Confirmar** para que salga en el overlay, o **Rechazar** si no corresponde (por ejemplo, un nombre inapropiado). También puedes bloquearlo con 🚫.
 
 ### Revisar reportes
 - Cuando un viewer usa **Reportar una frase**, en la lista **Frases y votos** esa frase muestra **⚑** con el número de reportes.
